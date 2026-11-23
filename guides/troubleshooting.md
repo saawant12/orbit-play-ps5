@@ -209,6 +209,10 @@ manually and export diagnostics.
   turn **Play away from home** on again in **Console setup**.
 - **"That away code didn’t work."** Get a new code on the PS5 (**Play away from
   home → Get a code**) and enter it within 30 minutes; each code works once.
+- **"The PS5 could not join Orbit Link."** The PS5 can't reach the Orbit Link
+  server. Check that it is connected to the internet. If you use NanoDNS to
+  block updates, set the PS5's DNS to `127.0.0.1`, not `127.0.0.2`; updates
+  stay blocked.
 - **Turn on fails at home.** The PS5 needs an internet connection to set up
   play away from home. With your own server, check its address and code.
 

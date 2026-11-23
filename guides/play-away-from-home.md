@@ -31,6 +31,10 @@ There is no account to create and no port to open on your router.
 When it's on, the line reads **Play away from home · on**; open it to see how
 your computer reaches the PS5, for example **direct connection · 28 ms**.
 
+If you block system updates with NanoDNS, set the PS5's DNS to `127.0.0.1`, not
+`127.0.0.2`, or turning it on fails with **"The PS5 could not join Orbit
+Link."** Updates stay blocked.
+
 Play away from home works with one PS5 at a time. If you have
 [several PS5s saved](getting-started.md#next-time-you-play), turning it on for
 one moves it there from the other, and the app tells you so first.
